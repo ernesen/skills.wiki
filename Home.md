@@ -1,3 +1,4 @@
 # Welcome to the skills wiki!
 
+![logo](https://miro.medium.com/max/700/1*eWfeaI79sVRTeb_xJfNUpQ.png)
 Creating a business case for an application modernization project: business requirements change, and businesses need to transform towards a digital model to realize opportunities that were never obtainable before the emergence of the cloud. These days most relevant companies build their entire business strategy around cloud capabilities to capture their market share, building capability around customer experience, usability, accessibility, and are taking things further and using customer data to personalize outreach. Users expect apps and systems to be simple and easy to use; they want better access to information and excellent user experience, thus a need for redesigning a legacy system.
